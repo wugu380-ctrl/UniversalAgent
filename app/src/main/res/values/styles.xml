@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Agent" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F7FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <color name="logo_bg">#F5F3FF</color>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="device_service">Universal Agent · 设备操作</string>
+    <string name="device_description">仅用于你发起的设备任务。在选定的应用中读取可见控件，逐次确认后向当前模型提供界面文字或执行点击、输入、滚动。可能涉及个人信息，请仔细核对预览。可随时停止并在此关闭服务。</string>
+</resources>

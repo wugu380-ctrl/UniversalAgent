@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Universal Agent">
+  <defs>
+    <linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="10" y1="90" x2="92" y2="18">
+      <stop offset="0" stop-color="#A5CBFF"/>
+      <stop offset="0.34" stop-color="#F2F0FF"/>
+      <stop offset="0.54" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#CAB4FF"/>
+    </linearGradient>
+    <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="39" y1="17" x2="62" y2="64">
+      <stop offset="0" stop-color="#9767FC"/>
+      <stop offset="0.38" stop-color="#8460FC"/>
+      <stop offset="0.83" stop-color="#B5A1FF"/>
+      <stop offset="1" stop-color="#EFE9FF"/>
+    </linearGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="29" y1="4" x2="17" y2="69">
+      <stop offset="0" stop-color="#F5ECFF"/>
+      <stop offset="0.56" stop-color="#B1ADFF"/>
+      <stop offset="1" stop-color="#93B7FF"/>
+    </linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="39" y1="17" x2="62" y2="64">
+      <stop offset="0" stop-color="#7359FA"/>
+      <stop offset="0.38" stop-color="#9070FF"/>
+      <stop offset="0.83" stop-color="#B5A1FF"/>
+      <stop offset="1" stop-color="#EFE9FF"/>
+    </linearGradient>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="29" y1="4" x2="17" y2="69">
+      <stop offset="0" stop-color="#F5ECFF"/>
+      <stop offset="0.56" stop-color="#BB9BFF"/>
+      <stop offset="1" stop-color="#A499FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M54,4 A50,50 0,1 0,54,104 A50,50 0,1 0,54,4" fill="url(#g0)"/>
+  <path d="M24,54 C20,34 38,14 60,13 C84,11 102,29 103,53 C96,27 66,28 55,54 C49,69 28,71 24,54 Z" fill="url(#g1)" transform="rotate(0 54 54)"/>
+  <path d="M5,56 C2,28 24,5 50,4 C13,16 5,62 37,69 C20,71 10,63 5,56 Z" fill="url(#g2)" transform="rotate(0 54 54)"/>
+  <path d="M24,54 C20,34 38,14 60,13 C84,11 102,29 103,53 C96,27 66,28 55,54 C49,69 28,71 24,54 Z" fill="url(#g3)" transform="rotate(180 54 54)"/>
+  <path d="M5,56 C2,28 24,5 50,4 C13,16 5,62 37,69 C20,71 10,63 5,56 Z" fill="url(#g4)" transform="rotate(180 54 54)"/>
+</svg>

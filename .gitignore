@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+*.apk
+/outputs/
+captures/
+.DS_Store
+/UniversalAgent-*-speech.zip
+/app/libs/sherpa-onnx-*.aar
+/app/src/main/assets/speech/asr/
