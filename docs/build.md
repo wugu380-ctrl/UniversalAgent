@@ -18,7 +18,8 @@ macOS 或 Linux 使用 `./gradlew`。预览版包名 `ai.universal.agent`，vers
 
 ## 如何核对
 
-- 公开版在 Windows 上从缺少五个语音文件的源码副本构建。用同版 ZIP 准备资源后，265 项 JVM 测试通过，零失败、零跳过。Android Lint 无报告。该测试覆盖本地模拟请求，不能代表所有服务商账号和套餐都可用。
+- 在 Windows 上分别从本地 ZIP 离线构建、从 GitHub 公开仓库重新克隆并在线构建。两次均通过 265 项 JVM 测试，零失败、零跳过。在线构建自动下载并校验了语音包。测试包含本地模拟请求，不能代表所有服务商账号和套餐都可用。
+- Android Lint 离线检查无报告，联网复验为 0 个错误、5 条依赖更新提示（`GradleDependency`），涉及 Compose BOM、Activity Compose、Lifecycle ViewModel Compose、Core KTX 和 ExifInterface。预览版保留已验证的版本。
 - 仓库里的 Android 代码和运行资源对应 0.2.5 预览版。发布的 APK 沿用已安装试用过的预览构建，APK v2 签名、16 KB 对齐和包清单已核对。签名证书 SHA-256 为 `f6069dc0895bcf94d1abce34cde07a341e9438665dcac5663c1af9c7aad78aab`。
 - 此前在 Android 13 模拟器使用独立接收器检查过闹钟、200 秒倒计时、取消后草稿保留、单个 PDF 临时只读交接。真实设备能发现的入口因系统而异。请勿把模拟接收器结果当作每款应用的执行保证。
 - 如需重复语音测试，Windows 上准备普通话 SAPI、PowerShell 7、Python 和 NumPy，运行 `./tools/voice-tests/make.ps1`。合成音频仅用于 `:app:assemblePreviewAndroidTest`。将预览 APK 和测试 APK 装到隔离的 SDK 模拟器，运行 `adb -e shell am instrument -w ai.universal.agent.test/ai.universal.agent.voice.AsrProbe`。合成测试无法反映真实口音和环境噪声。
