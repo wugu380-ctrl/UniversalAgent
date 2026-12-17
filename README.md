@@ -13,10 +13,23 @@
 
 朋友发来一句「周六下午两点半，故宫午门见」。把消息分享到 Universal Agent，选好支持工具调用的模型，告诉它「帮我查地图、准备日程，再拟一条回复」。你可以逐张修改卡片，再决定用哪个应用打开、保存或发送。
 
+## 一条邀约，三件事
+
+https://github.com/user-attachments/assets/4d4cc8c5-af28-4534-a0d6-e06214f8f90b
+
+[下载 24 秒竖屏演示（MP4，9.5 MB）](https://github.com/wugu380-ctrl/UniversalAgent/raw/refs/heads/main/docs/UniversalAgent-Demo.mp4) · [查看操作步骤](docs/guide.md)
+
+动画用虚构邀约和本地模拟回复演示地图查找、日程草稿和回复草稿。最后一步由你核对并决定是否发送。
+
+<details>
+<summary>查看模拟器里的三张卡片</summary>
+
 <p align="center">
   <img src="docs/screens/outing.png" alt="模拟邀约生成了故宫午门地图查找、周六看展日历草稿和分享给朋友的回复草稿" width="780"><br>
   <sub>0.2.2 模拟器演示，使用虚构邀约和本地模拟回复。图中三张卡片都等待用户确认。</sub>
 </p>
+
+</details>
 
 ## 不填密钥，先试一分钟
 
